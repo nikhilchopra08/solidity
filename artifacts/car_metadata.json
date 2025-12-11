@@ -1,0 +1,96 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "_brand",
+						"type": "string"
+					},
+					{
+						"internalType": "uint256",
+						"name": "_numWheels",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"inputs": [],
+				"name": "brand",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "description",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/car.sol": "car"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/car.sol": {
+			"keccak256": "0xa2d8aa9d4ae4f7ead1cd0f16fb00712b95a32e0bd066c66ab5927389d1d336e5",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://ac8ed16db29c1dfce77bca6cb66f44358aa46b9aaaf09e4c2a980390d3bafb8f",
+				"dweb:/ipfs/QmdU4veCD9m8vpYs6DuTBDnVnakNR2CeFD6Dz2cH8Bfgvg"
+			]
+		},
+		"contracts/vehicle.sol": {
+			"keccak256": "0x111b670063df9340983a832056fc256594bfd82c0a6ffc8b5fee8ec841f088d2",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://1ddf656caf0c7f72edb63c46ac5ea1acf9f8177d9070e27ea92fd1c7eae6cc91",
+				"dweb:/ipfs/QmWGH1c4psi3AJeHBGGFM2UoF5PGwghBre5gc3SfWGSJtg"
+			]
+		}
+	},
+	"version": 1
+}
